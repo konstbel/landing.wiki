@@ -5,6 +5,9 @@
 
 ### як запусціць
 
+```bash
 yarn install
 cp secret.dist secret
 yarn watch:dev
+```
+сервер будзе слухаць на парту 3000
