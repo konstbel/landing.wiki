@@ -1,4 +1,5 @@
-Сэрвіс знаходзіцца ў каталёге `admin`
+1. Нагадаем для распрацоўкі карыстаемся галінай [dev](https://github.com/konstbel/landing/tree/dev) 
+2. Сэрвіс знаходзіцца ў [тэчцы](https://github.com/konstbel/landing/tree/dev/admin) `admin`
 
 ## Бэкэнд
 знаходзіцца ў каталёге `admin/backend` i уяўляе з сабе express.js прыкладанне якое заховывае імэйлы падпісантаў, стасуецца с базай дадзенных `postgresql` і другімі сэрвісамі.
