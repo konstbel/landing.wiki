@@ -13,3 +13,7 @@ docker-compose up # start backend_web and db services
 ./infrastructure/bootstrap_db.sh admin@example.com qwerty12345 # bootstrap the database structure and add admin user with given email and password
 ```
 сервер будзе слухаць на парту 3000
+
+## Карысныя спасылкі
+* Як паставіць докер (???) сваімі рукамі
+* Як паставіць [psql](https://tecadmin.net/install-postgresql-server-on-ubuntu/) сваимі рукамі
