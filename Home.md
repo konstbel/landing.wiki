@@ -4,11 +4,11 @@
 <details> 
 <summary></summary>
 custom_mark10
-digraph scheme {
+ digraph scheme {
 	{
 		node 	   [shape = rectangle];
 		repo 	   [shape = plaintext label=<
-<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0">
+ <TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0">
   <TR>
     <TD colspan="3" port="main">Git-репозиторий</TD>
   </TR>
@@ -17,7 +17,7 @@ digraph scheme {
     <td>Админка</td>
     <td port="layout">Верстка</td>
   </TR>
-</TABLE>>];
+ </TABLE>>];
 		cms        [label = "CMS - forestry.io"]
 		production [label =<Сервер svezhyvecer.by <br/> Хостинг Netlify>]
 	}
@@ -26,7 +26,7 @@ digraph scheme {
 
 	cms -> repo:content  [ label = "Ветка master" ];
 	repo:main -> production [ label = "Ветка master" ];
-}
+ }
 custom_mark10
 </details>
 
