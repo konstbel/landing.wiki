@@ -1,9 +1,9 @@
 ## Агульная схема 
 
-![Alt text](https://g.gravizo.com/source/custom_mark10?https%3A%2F%2Fraw.githubusercontent.com%2Fwiki%2Fkonstbel%2Flanding%2FHome.md)
+![Alt text](https://g.gravizo.com/g?digraph%20scheme%20{{node%20%20%20%20[shape%20=%20rectangle];repo%20%20%20%20[shape%20=%20plaintext%20label=%3C%3CTABLE%20BORDER=%220%22%20CELLBORDER=%221%22%20CELLSPACING=%220%22%3E%3CTR%3E%3CTD%20colspan=%223%22%20port=%22main%22%3EGit-%D1%80%D0%B5%D0%BF%D0%BE%D0%B7%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B9%3C/TD%3E%3C/TR%3E%3CTR%3E%3Ctd%20port=%22content%22%3E%D0%9A%D0%BE%D0%BD%D1%82%D0%B5%D0%BD%D1%82%3C/td%3E%3Ctd%3E%D0%90%D0%B4%D0%BC%D0%B8%D0%BD%D0%BA%D0%B0%3C/td%3E%3Ctd%20port=%22layout%22%3E%D0%92%D0%B5%D1%80%D1%81%D1%82%D0%BA%D0%B0%3C/td%3E%3C/TR%3E%3C/TABLE%3E%3E];cms%20%20%20%20%20%20%20%20[label%20=%20%22CMS%20-%20forestry.io%22]production%20[label%20=%3C%D0%A1%D0%B5%D1%80%D0%B2%D0%B5%D1%80%20svezhyvecer.by%20%3Cbr/%3E%20%D0%A5%D0%BE%D1%81%D1%82%D0%B8%D0%BD%D0%B3%20Netlify%3E]}rankdir=LR;size=%2220,5%22cms%20-%3E%20repo:content%20%20[%20label%20=%20%22%D0%92%D0%B5%D1%82%D0%BA%D0%B0%20master%22%20];repo:main%20-%3E%20production%20[%20label%20=%20%22%D0%92%D0%B5%D1%82%D0%BA%D0%B0%20master%22%20];})
 <details> 
-<summary></summary>
-custom_mark10
+<summary>Исходный код схемы</summary>
+
  digraph scheme {
 	{
 		node 	   [shape = rectangle];
@@ -27,7 +27,7 @@ custom_mark10
 	cms -> repo:content  [ label = "Ветка master" ];
 	repo:main -> production [ label = "Ветка master" ];
  }
-custom_mark10
+
 </details>
 
 ## Агульныя манітор тэх групы:
